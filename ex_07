@@ -1,0 +1,14 @@
+    id,
+    tai_khoan_id,
+    so_du_truoc,
+    so_du_sau,
+    thoi_gian
+from lichsusodu
+order by id;
+select
+    id,
+    procedure_name,
+    error_message,
+    error_time
+from error_logs
+order by id;
